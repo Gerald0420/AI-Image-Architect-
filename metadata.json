@@ -1,0 +1,6 @@
+{
+  "name": "AI Image Prompt Architect",
+  "description": "An application to construct detailed image generation prompts by selecting from predefined parameters. Users can choose composition, subject, style, and technical details, which dynamically build a prompt string ready for use.",
+  "requestFramePermissions": [],
+  "prompt": ""
+}
